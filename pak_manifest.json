@@ -1,23 +1,23 @@
 {
-  "version": 470,
-  "pak_name": "game_patch_4.7.0.21753.pak",
-  "download_url": "https://raw.githubusercontent.com/hussam8al/fps-profiles/main/game_patch_4.7.0.21753.pak",
-  "sha256": "d59e8c94c4781b19547cbb60fbd619f648c65869fc921375b03b7723ceef6929",
-  "size_bytes": 6230777,
+  "version": 471,
+  "pak_name": "game_patch_4.7.0.21807.pak",
+  "download_url": "https://raw.githubusercontent.com/hussam8al/fps-profiles/main/game_patch_4.7.0.21807.pak",
+  "sha256": "1d5201d0d1c74b500df6c36613215977ed1d7913b532b0cf885b1204f9906907",
+  "size_bytes": 2020571,
   "working": true,
   "editions": {
     "pubg": {
-      "version": 470,
-      "pak_name": "game_patch_4.7.0.21753.pak",
+      "version": 471,
+      "pak_name": "game_patch_4.7.0.21807.pak",
       "download_url": "https://raw.githubusercontent.com/hussam8al/fps-profiles/main/pubg.zip",
-      "sha256": "467ac9069010d26653ac3b46baa56620653f924b835c43ccbcb3c656f3fd1d5b",
-      "size_bytes": 6292311,
-      "offset": 274608,
+      "sha256": "5ab86ec444f8bb74b486e1b8ed367f2bdde1aeffe2558af36946db163c666bad",
+      "size_bytes": 2082121,
+      "offset": 684560,
       "model_string": "SM-F946D|SM-F946W|SM-F946U1|SM-F946BE|SM-F946N|SM-F946B",
       "string_length": 55,
       "key": "nE1jQ6qK5tW7rM8iD5vV53",
       "comp": 6,
-      "max_block_bytes": 7152,
+      "max_block_bytes": 7104,
       "supports_165fps": true,
       "working": true
     },
@@ -37,20 +37,19 @@
       "working": true
     },
     "flash": {
-      "version": 470,
-      "pak_name": "game_patch_4.7.0.21753.pak",
+      "version": 471,
+      "pak_name": "game_patch_4.7.0.21807.pak",
       "download_url": "https://raw.githubusercontent.com/hussam8al/fps-profiles/main/pubg.zip",
-      "sha256": "467ac9069010d26653ac3b46baa56620653f924b835c43ccbcb3c656f3fd1d5b",
-      "size_bytes": 6292311,
-      "offset": 274608,
+      "sha256": "5ab86ec444f8bb74b486e1b8ed367f2bdde1aeffe2558af36946db163c666bad",
+      "size_bytes": 2082121,
+      "offset": 684560,
       "model_string": "SM-F946D|SM-F946W|SM-F946U1|SM-F946BE|SM-F946N|SM-F946B",
       "string_length": 55,
       "key": "nE1jQ6qK5tW7rM8iD5vV53",
       "comp": 6,
-      "max_block_bytes": 7152,
+      "max_block_bytes": 7104,
       "supports_165fps": true,
       "working": true
     }
   }
 }
-
