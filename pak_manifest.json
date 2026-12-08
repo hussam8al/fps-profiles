@@ -22,12 +22,12 @@
       "working": true
     },
     "bgmi": {
-      "version": 470,
-      "pak_name": "game_patch_4.7.0.21753.pak",
+      "version": 471,
+      "pak_name": "game_patch_4.7.0.21807.pak",
       "download_url": "https://raw.githubusercontent.com/hussam8al/fps-profiles/main/bgmi.zip",
-      "sha256": "b10563e6f234f10f35656189495ff0b52f39e892613eb29458a25d4e55ce3f5b",
-      "size_bytes": 6253161,
-      "offset": 1855440,
+      "sha256": "8de5ef9e0321bcbf23ac906f069fa14390b95ba31ff74fc4bd871f5ee42834c8",
+      "size_bytes": 1980700,
+      "offset": 1288913,
       "model_string": "SM-S9210|SM-S921B|SM-S921B/DS|SM-S921U|SM-S921U1|SM-S921W",
       "string_length": 57,
       "key": "nE1jQ6qK5tW7rM8iD5vV53",
