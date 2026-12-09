@@ -1,5 +1,5 @@
 {
-  "version": 471,
+  "version": 472,
   "pak_name": "game_patch_4.7.0.21807.pak",
   "download_url": "https://raw.githubusercontent.com/hussam8al/fps-profiles/main/game_patch_4.7.0.21807.pak",
   "sha256": "1d5201d0d1c74b500df6c36613215977ed1d7913b532b0cf885b1204f9906907",
@@ -7,10 +7,10 @@
   "working": true,
   "editions": {
     "pubg": {
-      "version": 471,
+      "version": 472,
       "pak_name": "game_patch_4.7.0.21807.pak",
       "download_url": "https://raw.githubusercontent.com/hussam8al/fps-profiles/main/pubg.zip",
-      "sha256": "5ab86ec444f8bb74b486e1b8ed367f2bdde1aeffe2558af36946db163c666bad",
+      "sha256": "a27ac1063f4f9bfb8b4b576b86df946b09a0a6d3d4580010c85940a406163666",
       "size_bytes": 2082121,
       "offset": 684560,
       "model_string": "SM-F946D|SM-F946W|SM-F946U1|SM-F946BE|SM-F946N|SM-F946B",
@@ -22,10 +22,10 @@
       "working": true
     },
     "bgmi": {
-      "version": 471,
+      "version": 472,
       "pak_name": "game_patch_4.7.0.21807.pak",
       "download_url": "https://raw.githubusercontent.com/hussam8al/fps-profiles/main/bgmi.zip",
-      "sha256": "8de5ef9e0321bcbf23ac906f069fa14390b95ba31ff74fc4bd871f5ee42834c8",
+      "sha256": "feb6be7612d34af6173ad033bef99e00c49fd2871f94b1eff45b1f6df6f06536",
       "size_bytes": 1980700,
       "offset": 1288913,
       "model_string": "SM-S9210|SM-S921B|SM-S921B/DS|SM-S921U|SM-S921U1|SM-S921W",
@@ -37,10 +37,10 @@
       "working": true
     },
     "flash": {
-      "version": 471,
+      "version": 472,
       "pak_name": "game_patch_4.7.0.21807.pak",
       "download_url": "https://raw.githubusercontent.com/hussam8al/fps-profiles/main/pubg.zip",
-      "sha256": "5ab86ec444f8bb74b486e1b8ed367f2bdde1aeffe2558af36946db163c666bad",
+      "sha256": "a27ac1063f4f9bfb8b4b576b86df946b09a0a6d3d4580010c85940a406163666",
       "size_bytes": 2082121,
       "offset": 684560,
       "model_string": "SM-F946D|SM-F946W|SM-F946U1|SM-F946BE|SM-F946N|SM-F946B",
